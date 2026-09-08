@@ -1,0 +1,19 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "ORGANIZATION NAME",
+  "url": "https://example.com",
+  "logo": "https://example.com/logo.png",
+  "description": "What the organization does, phrased the same way everywhere.",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+1-000-000-0000",
+    "contactType": "customer service",
+    "areaServed": "US",
+    "availableLanguage": ["English"]
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/example",
+    "https://www.youtube.com/@example"
+  ]
+}
