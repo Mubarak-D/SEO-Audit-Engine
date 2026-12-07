@@ -1,4 +1,6 @@
-# SEO Audit Engine — a Claude skill
+# SEO Audit Engine
+
+It is Markdown instructions, checklists and JSON-LD templates. There is no code to run.
 
 An all-in-one SEO and Generative Engine Optimization (GEO) skill. It turns Claude
 into a search strategist that audits sites for both classic search engines and AI
@@ -10,14 +12,14 @@ back a prioritized backlog and dev-ready tickets.
 **Claude Code (personal skill)**
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/seo-audit-engine.git \
+git clone https://github.com/Mubarak-D/SEO-Audit-Engine.git \
   ~/.claude/skills/seo-audit-engine
 ```
 
 **Per project**
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/seo-audit-engine.git \
+git clone https://github.com/Mubarak-D/SEO-Audit-Engine.git \
   .claude/skills/seo-audit-engine
 ```
 
